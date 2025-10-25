@@ -1,0 +1,110 @@
+/* inter-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/inter-v20-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/inter-v20-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/inter-v20-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/*GLOBAL STYLE START*/
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+ul,
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+/*GLOBAL STYLE END*/
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #141414;
+
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.profile {
+  width: 384px;
+  height: 611px;
+  background-color: #1f1f1f;
+  padding: 40px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.profile-img {
+  border-radius: 999px;
+  margin-bottom: 24px;
+}
+.about-profile {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.aboutprofile-title {
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+.aboutprofile-sub {
+  font-size: 14px;
+  font-weight: 700;
+  color: #c4f82a;
+  margin-bottom: 24px;
+}
+.profile-bio {
+  margin-bottom: 24px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.links-item {
+  font-size: 14px;
+  width: 304px;
+  height: 45px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #333333;
+}
+a {
+  color: #ffffff;
+}
